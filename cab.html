@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=S, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h2>История заказов</h2>
+        <ol>
+            <li>Александр Пушкин "Сказка о Царе Салтане"</li>
+            <li>Александр Пушкин "Сказка о Царе Салтане"</li>
+            <li>Александр Пушкин "Сказка о Царе Салтане"</li>
+        </ol>
+    </div>
+    <form id="otzuv">
+        <textarea name="otzuv" placeholder="Оставить отзыв" required></textarea>
+        <button type="submit" id="btnOt">Оставит отзыв</button>
+    </form>
+    <a href="za.html">Оставить заявку</a>
+        <script>
+        document.getElementById('otzuv').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Отзыв оставлен!');
+        })
+    </script>
+</body>
+</html>

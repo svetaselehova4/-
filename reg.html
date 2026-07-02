@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cont">
+    <h1>Регистрация</h1>
+    <form id="reg">
+        <input type="text" placeholder="Фамилия" required>
+        <input type="text" placeholder="Имя" required>
+        <input type="text" placeholder="Телефон" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Логин" required>
+        <input type="password" placeholder="Пароль" required>        
+        <button type="submit" id="btnReg"><b>Зарегистрироваться</b></button>
+    </form>
+        <a href="avtor.html">Уже зарегистрированы? Войти</a>       
+    </div>
+    <script>
+        document.getElementById('reg').addEventListener('submit', function(e){
+            e.preventDefault();
+            alert('Регистрация успешна!');
+        })
+    </script>
+</body>
+</html>

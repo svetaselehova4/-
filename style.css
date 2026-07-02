@@ -1,0 +1,24 @@
+.cont {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#reg, #avtor, #za {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    padding: 10px 35%;
+}
+#btnReg,#avtbtn {
+    height: 50px;
+    width: 80%;
+    margin: 10px 40px;
+    background-color: blueviolet;
+    color: white;
+}
+input {
+    margin: 5px 0;
+    height: 20px;
+}
